@@ -30,9 +30,9 @@ Free, open source and private.
 - **No admin rights**, to install it or to run it.
 - **Out of the way.** Widgets live on the desktop, behind your windows, never on top of them.
 
-[![Resizing, ticking off a to-do list, feeding the desktop pet](docs/preview.webp)](https://github.com/TyLinfoot/desktop-widgets/releases/download/v0.2.1/desktop-widgets-short.mp4)
+[![Resizing, ticking off a to-do list, feeding the desktop pet](docs/preview.webp)](https://github.com/TyLinfoot/desktop-widgets/releases/download/v0.2.2/desktop-widgets-short.mp4)
 
-Trailers, with sound: [36 seconds](https://github.com/TyLinfoot/desktop-widgets/releases/download/v0.2.1/desktop-widgets-short.mp4) or [85 seconds](https://github.com/TyLinfoot/desktop-widgets/releases/download/v0.2.1/desktop-widgets-long.mp4).
+Trailers, with sound: [36 seconds](https://github.com/TyLinfoot/desktop-widgets/releases/download/v0.2.2/desktop-widgets-short.mp4) or [85 seconds](https://github.com/TyLinfoot/desktop-widgets/releases/download/v0.2.2/desktop-widgets-long.mp4).
 
 ## Install
 
@@ -51,7 +51,7 @@ them. Choose **More info**, then **Run anyway**. To check your download first, c
 Get-FileHash .\DesktopWidgets-*-setup.exe
 ```
 
-**Update:** quit the app from its tray icon, then run the new version. Your widgets carry over.
+**Update:** right-click any widget and choose **Quit Desktop Widgets**, then run the new version. Your widgets carry over.
 
 **Uninstall:** use **Settings → Apps → Installed apps** in Windows. It asks before deleting your notes and lists.
 For the portable version, turn off **Start with Windows** in its settings, quit it, and delete the file. Your
@@ -59,8 +59,9 @@ widgets are in `%APPDATA%\DesktopWidgets`; delete that folder too if you do not 
 
 ## How to use it
 
-The first time, you get a clock, a calendar and a to-do list, and the gallery opens. After that, the app lives in
-the tray, next to the Windows clock. Click its icon to open the gallery again.
+The first time, you get a clock, a calendar and a to-do list, and the gallery opens. After that, the app runs in
+the background. To open the gallery again, right-click any widget and choose **Add widgets**, start the app again, or
+click its icon next to the Windows clock.
 
 ![The gallery](docs/gallery.png)
 
@@ -123,7 +124,8 @@ It is probably behind your windows. Press <kbd>Win</kbd> + <kbd>D</kbd>. If it i
 icon and check that **Hide widgets** is off. **On my desktop**, in the gallery, lists every widget you have.
 
 **Where is the tray icon?**
-Windows may have tucked it behind the **^** arrow by the clock. Drag it out to keep it in view.
+Windows may have tucked it behind the **^** arrow by the clock. Drag it out to keep it in view. If you use another
+dock or taskbar, the icon may not show at all, but you do not need it: right-click any widget instead.
 
 **Does it go online?**
 Only for widgets that need it, such as weather and news, and only while they are on your desktop.

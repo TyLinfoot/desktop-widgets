@@ -18,6 +18,7 @@ const CLEAR: u32 = 2;
 const AUTOSTART: u32 = 3;
 const DONE: u32 = 4;
 const REMOVE: u32 = 5;
+const QUIT: u32 = 6;
 const LOCK: u32 = 7;
 const SCROLLBAR: u32 = 8;
 const UNDO: u32 = 9;
@@ -80,6 +81,7 @@ pub enum Action {
         folder: bool,
     },
     ToggleAutostart,
+    Quit,
     Close,
 }
 
@@ -285,6 +287,7 @@ impl Panel {
             SEARCH => return self.edit_search(hit.rect),
             CLEAR => self.go(self.page),
             AUTOSTART => return Action::ToggleAutostart,
+            QUIT => return Action::Quit,
             DONE => return Action::Close,
             LOCK => return Action::ToggleLock,
             REMOVE => {
@@ -491,6 +494,15 @@ impl Panel {
             }
             switch(c, Rect::new(r.x, y, w, 30.0), "Start with Windows", shell::autostart(), AUTOSTART);
             y += 46.0;
+            let running = "Your widgets keep running when you close this window. To open it again, right-click any \
+                           widget, start the app again, or click its icon near the Windows clock.";
+            c.text(running, Rect::new(r.x, y, w, 36.0), t(12.5).dim().wrap().top());
+            y += 44.0;
+            let quit = Rect::new(r.x, y, 180.0, 32.0);
+            c.fill(quit, 8.0, c.th.bad.alpha(if panel.hover == Some(QUIT) { 0.28 } else { 0.16 }));
+            c.text("Quit Desktop Widgets", quit, t(13.0).semibold().center().color(c.th.bad));
+            c.hit(quit, QUIT);
+            y += 50.0;
             let about = concat!(
                 "Desktop Widgets ",
                 env!("CARGO_PKG_VERSION"),

@@ -1057,6 +1057,7 @@ impl App {
                 self.modal = Some(Modal::Pick { target, owner: hwnd, key, folder });
             }
             Action::ToggleAutostart => shell::set_autostart(!shell::autostart()),
+            Action::Quit => self.run(Command::Quit),
             Action::Close => dispatch(Input::Closed(hwnd)),
         }
     }
@@ -1143,9 +1144,12 @@ impl App {
             Item::Command("Lock in place", saved.locked, Command::Lock(id)),
             Item::Command("Duplicate", false, Command::Duplicate(id)),
             Item::Line,
-            Item::Command("Add widgets…", false, Command::Gallery),
-            Item::Line,
             Item::Command("Remove", false, Command::Remove(id)),
+            Item::Line,
+            // Also here because the tray icon can be hidden, or the whole taskbar replaced.
+            Item::Command("Add widgets…", false, Command::Gallery),
+            Item::Command("Settings…", false, Command::Settings),
+            Item::Command("Quit Desktop Widgets", false, Command::Quit),
         ]
     }
 
