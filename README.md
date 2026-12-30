@@ -30,7 +30,9 @@ Free, open source and private.
 - **No admin rights**, to install it or to run it.
 - **Out of the way.** Widgets live on the desktop, behind your windows, never on top of them.
 
-![Resizing, ticking off a to-do list, feeding the desktop pet](docs/preview.webp)
+[![Resizing, ticking off a to-do list, feeding the desktop pet](docs/preview.webp)](https://github.com/TyLinfoot/desktop-widgets/releases/download/v0.2.1/desktop-widgets-short.mp4)
+
+Trailers, with sound: [36 seconds](https://github.com/TyLinfoot/desktop-widgets/releases/download/v0.2.1/desktop-widgets-short.mp4) or [85 seconds](https://github.com/TyLinfoot/desktop-widgets/releases/download/v0.2.1/desktop-widgets-long.mp4).
 
 ## Install
 
