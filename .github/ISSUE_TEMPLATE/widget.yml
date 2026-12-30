@@ -1,0 +1,13 @@
+name: Suggest a widget
+description: An idea for a new widget, or something one of them should do
+labels: [widget idea]
+body:
+  - type: textarea
+    attributes:
+      label: What should it show or do?
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Where would its information come from?
+      description: Online services must be free and need no key or account.

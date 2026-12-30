@@ -1,0 +1,26 @@
+name: Something is wrong
+description: A widget or the app does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. A screenshot helps.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Which widget?
+      placeholder: Weather now
+  - type: input
+    attributes:
+      label: App version
+      placeholder: 0.2.1
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
